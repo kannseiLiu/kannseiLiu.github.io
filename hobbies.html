@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Qiansheng Liu | Snowboarding &amp; Film Photography</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="main.js"></script>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="signature" href="index.html#about">Qiansheng Liu</a>
+    <nav id="links">
+      <a href="index.html#about">About</a>
+      <a href="index.html#research">Research</a>
+      <a href="index.html#publications">Publications</a>
+      <a href="index.html#software">Software</a>
+      <a href="hobbies.html" aria-current="page">Hobbies</a>
+      <a href="index.html#cv">CV</a>
+    </nav>
+    <button id="theme" aria-label="Switch to dark mode"><i></i></button>
+    <button id="menu" aria-controls="links" aria-expanded="false" aria-label="Navigation"><i></i></button>
+  </div>
+</header>
+<main class="wrap" id="top">
+  <section id="snow">
+    <h1><strong>Snowboarding</strong></h1>
+    <p>Three frames from my rides in January 2025. <a href="#film">Jump to film photography ↓</a></p>
+    <div class="gallery slopes">
+      <button data-open="photo"><img loading="lazy" src="assets/gallery/ride-2.webp" alt="Carving under a clear blue sky"></button>
+      <button data-open="photo"><img loading="lazy" src="assets/gallery/ride-5.webp" alt="A wide turn through powder beside the forest"></button>
+      <button data-open="photo"><img loading="lazy" src="assets/gallery/ride-3.webp" alt="A break in the snow above the valley"></button>
+    </div>
+  </section>
+  <section id="film">
+    <h2>Film Photography</h2>
+    <div class="gallery">
+      <button data-open="photo"><img loading="lazy" src="assets/gallery/frame-52.webp" alt="Brick tower in late afternoon light"></button>
+      <button data-open="photo"><img loading="lazy" src="assets/gallery/frame-51.webp" alt="Autumn leaves in the sunlight"></button>
+      <button data-open="photo"><img loading="lazy" src="assets/gallery/frame-58.webp" alt="Red brick buildings under a blue sky"></button>
+      <button data-open="photo"><img loading="lazy" src="assets/gallery/frame-87.webp" alt="Clouds around a mountain summit"></button>
+      <button data-open="photo"><img loading="lazy" src="assets/gallery/frame-98.webp" alt="Ferris wheel in black and white"></button>
+      <button data-open="photo"><img loading="lazy" src="assets/gallery/frame-145.webp" alt="A distant spire reflected on the water"></button>
+      <button data-open="photo"><img loading="lazy" src="assets/gallery/frame-5.webp" alt="Railway tracks through the fields"></button>
+      <button data-open="photo"><img loading="lazy" src="assets/gallery/frame-41.webp" alt="Equestrian statue against the sky"></button>
+      <button data-open="photo"><img loading="lazy" src="assets/gallery/frame-65.webp" alt="Across the water"></button>
+    </div>
+  </section>
+  <footer>© 2026 Qiansheng Liu <a href="#top">Back to top ↑</a></footer>
+</main>
+<dialog id="photo" aria-label="Photo viewer">
+  <button aria-label="Close" class="close"><i></i></button>
+  <img alt="">
+  <div class="controls"><button aria-label="Previous photo">←</button><span aria-live="polite"></span><button aria-label="Next photo">→</button></div>
+</dialog>
+</body>
+</html>
