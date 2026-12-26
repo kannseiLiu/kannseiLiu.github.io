@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Qiansheng Liu | Astrophysics &amp; Machine Learning</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="main.js"></script>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="signature" href="#about">Qiansheng Liu</a>
+    <nav id="links">
+      <a href="#about" aria-current="location">About</a>
+      <a href="#research">Research</a>
+      <a href="#publications">Publications</a>
+      <a href="#software">Software</a>
+      <button data-open="cv">CV</button>
+    </nav>
+    <button id="theme" aria-label="Switch to dark mode"><i></i></button>
+    <button id="menu" aria-controls="links" aria-expanded="false" aria-label="Navigation"><i></i></button>
+  </div>
+</header>
+<main class="wrap">
+  <section id="about">
+    <button class="portrait" data-open="photo" aria-label="Enlarge portrait"><img src="assets/portrait.jpg" width="480" height="640" alt="Qiansheng Liu"></button>
+    <h1><strong>Qiansheng</strong> Liu <span lang="zh">刘乾晟</span></h1>
+    <p>I’m a Ph.D. candidate in Physics at <a href="https://www.global.hokudai.ac.jp/">Hokkaido University</a> in Sapporo, Japan. I work in the <a href="https://astro3.sci.hokudai.ac.jp/huat/en/people/">Astro Theory Group</a>, where I study how galaxies evolve and why they stop forming stars.</p>
+    <p>I earned my M.Sc. in Physics at Hokkaido University in 2024 and my B.Sc. in Physics at Heilongjiang University in 2021.</p>
+    <p>My research combines <b>computational astrophysics</b> and <b>machine learning</b>. I use galaxy simulations to explore three questions:</p>
+    <ul>
+      <li>What can a galaxy’s metal content tell us about its gas supply? <a href="#metals">ν²GC</a></li>
+      <li>Can we predict when a satellite galaxy will stop forming stars? <a href="#satellites">IllustrisTNG300</a></li>
+      <li>Which signatures of cosmology persist across different galaxy formation models? <a href="#camels">CAMELS</a></li>
+    </ul>
+    <p>💻 &nbsp;I also build <a href="#software">open-source tools</a> for macOS and write tutorials on machine learning.</p>
+    <p>✉️ &nbsp;I welcome conversations about galaxy evolution, scientific computing, and applied machine learning.</p>
+    <div class="social">
+      <a href="mailto:liu@astro1.sci.hokudai.ac.jp"><i style="--icon:url(assets/envelope.svg)"></i>Email</a>
+      <a href="https://github.com/kannseiLiu"><i style="--icon:url(assets/github.svg)"></i>GitHub</a>
+      <a href="https://www.linkedin.com/in/qiansheng-liu-7a7ab640b/"><i style="--icon:url(assets/linkedin.svg)"></i>LinkedIn</a>
+      <a href="https://arxiv.org/abs/2506.00378">arXiv ↗</a>
+      <button data-open="cv"><i style="--icon:url(assets/file-lines.svg)"></i>CV</button>
+    </div>
+  </section>
+  <section id="news">
+    <h2>What’s New</h2>
+    <div class="updates">
+      <p><time>2026.09</time><span>📚</span><span>I shared a Chinese <a href="https://github.com/kannseiLiu/rag-from-scratch-for-beginners">tutorial on building a PDF question-answering system</a> from scratch.</span></p>
+      <p><time>2026.08</time><span>🌙</span><span>I built <a href="https://github.com/kannseiLiu/WakeWise">WakeWise</a> to investigate why a Mac wakes up and which apps use energy.</span></p>
+      <p><time>2026.06</time><span>📂</span><span>I created <a href="https://github.com/kannseiLiu/-FolderLens">FolderLens</a>, a lightweight folder inspection tool for macOS.</span></p>
+      <p><time>2025.05</time><span>🔭</span><span>Our <a href="#publications">paper on stellar metallicity</a> is available on arXiv.</span></p>
+    </div>
+  </section>
+  <section id="research">
+    <h2>Selected Research</h2>
+    <article id="metals"><h3>Gas supply and stellar metallicity · ν²GC</h3>
+      <p>I analyzed 7.1 million simulated galaxy records to study why passive galaxies contain more metals in their stars than star-forming galaxies of the same stellar mass. In our model, the difference largely reflects what happens when fresh gas stops arriving. <a href="#publications">Read the paper ↓</a></p></article>
+    <article id="satellites"><h3>Predicting satellite quenching · IllustrisTNG300</h3>
+      <p>I use the properties of satellites when they enter a larger halo to predict whether they will stop forming stars within two billion years. I keep entire host halos separate between training and testing so that the model has to generalize to new environments.</p></article>
+    <article id="camels"><h3>Cosmology across simulations · CAMELS</h3>
+      <p>I compare 3,000 simulations from IllustrisTNG, SIMBA, and ASTRID. I test whether changes in cosmological parameters leave similar traces in galaxy populations when the simulations use different prescriptions for galaxy formation.</p></article>
+  </section>
+  <section id="publications">
+    <h2>Publications</h2>
+    <details><summary>The origin of the metallicity difference between star-forming and passive galaxies: Insights from ν2GC semi-analytic model</summary>
+    <p>We varied the efficiency of star formation in a semi-analytic model. The results point to strangulation, the loss of fresh gas supply, as a key explanation for the metallicity gap. Isolated low-mass galaxies offer a way to test how models treat gas accretion.</p></details>
+    <p><b>Qiansheng Liu</b>, Takashi Okamoto, Taira Oogi, Masahiro Nagashima · 2025</p>
+    <a href="https://arxiv.org/abs/2506.00378">arXiv:2506.00378</a> &nbsp;·&nbsp; <a href="https://arxiv.org/pdf/2506.00378">PDF ↗</a>
+  </section>
+  <section id="software">
+    <h2>Open-Source Software</h2>
+    <div class="grid">
+      <article><h3><a href="https://github.com/kannseiLiu/rag-from-scratch-for-beginners">RAG from Scratch ↗</a></h3><p>A Chinese tutorial on retrieving passages from PDFs and answering questions with Ollama or the OpenAI API.</p></article>
+      <article><h3><a href="https://github.com/kannseiLiu/WakeWise">WakeWise ↗</a></h3><p>A Swift app that shows Mac sleep and wake events alongside live energy use by app.</p></article>
+      <article><h3><a href="https://github.com/kannseiLiu/-FolderLens">FolderLens ↗</a></h3><p>A macOS utility for previewing files and summarizing the contents of local folders.</p></article>
+    </div>
+  </section>
+  <footer>© 2026 Qiansheng Liu <a href="#about">Back to top ↑</a></footer>
+</main>
+<dialog id="photo" aria-label="Portrait"><button aria-label="Close" class="close"><i></i></button><img alt=""></dialog>
+<dialog id="cv" aria-label="Curriculum vitae">
+  <button aria-label="Close" class="close"><i></i></button>
+  <h2>Qiansheng Liu · 刘乾晟</h2>
+  <p>Sapporo, Japan · liu@astro1.sci.hokudai.ac.jp</p>
+  <h3>Education</h3>
+  <p>2024–present · Ph.D. candidate in Physics, Hokkaido University (expected March 2027)<br>2022–2024 · M.Sc. in Physics, Hokkaido University<br>2017–2021 · B.Sc. in Physics, Heilongjiang University</p>
+  <h3>Research</h3>
+  <ul><li>ν²GC · Stellar metallicity and gas supply in 7.1 million galaxy records</li><li>IllustrisTNG300 · Satellite quenching prediction with host-level validation</li><li>CAMELS · Robustness tests across three simulation suites</li></ul>
+  <h3>Publication</h3><div id="citation"></div>
+  <h3>Skills and languages</h3>
+  <p>Python, C++, Linux, NumPy, pandas, scikit-learn, PyTorch, HDF5<br>Mandarin (native), English (TOEFL iBT 96), Japanese (JLPT N2)</p>
+  <button id="print">Print / Save PDF</button>
+</dialog>
+</body>
+</html>
